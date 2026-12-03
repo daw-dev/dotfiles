@@ -1,0 +1,8 @@
+[packages]
+arch = ["neovim", "git", "ripgrep", "fd"]
+
+[links]
+"config" = "~/.config/nvim"
+
+[hooks]
+post_install = ["nvim --headless '+Lazy! restore' +qa"]

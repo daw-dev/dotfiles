@@ -1,0 +1,5 @@
+[packages]
+arch = ["ghostty"]
+
+[links]
+"config" = "~/.config/ghostty"

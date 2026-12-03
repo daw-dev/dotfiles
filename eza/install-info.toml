@@ -1,0 +1,5 @@
+[packages]
+arch = ["eza"]
+
+[links]
+"config" = "~/.config/eza"

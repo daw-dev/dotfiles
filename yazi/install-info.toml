@@ -1,0 +1,8 @@
+[packages]
+arch = ["yazi", "ffmpeg", "7zip", "jq", "poppler", "fd", "ripgrep", "fzf", "zoxide"]
+
+[links]
+"config" = "~/.config/yazi"
+
+[hooks]
+post_install = ["ya pkg install"]

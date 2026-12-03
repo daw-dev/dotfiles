@@ -1,0 +1,11 @@
+depends_on = ["eza", "jj", "starship", "yazi"]
+
+[packages]
+arch = ["nushell", "bat", "zoxide"]
+aur = ["carapace-bin"]
+
+[links]
+"config" = "~/.config/nushell"
+
+# [hooks]
+# post_install = ["chsh -s /usr/bin/nu"]

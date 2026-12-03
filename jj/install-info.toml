@@ -1,0 +1,5 @@
+[packages]
+arch = ["jujutsu", "git"]
+
+[links]
+"config" = "~/.config/jj"

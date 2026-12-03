@@ -1,0 +1,6 @@
+#:schema https://jj-vcs.github.io/jj/latest/config-schema.json
+
+[user]
+name = "daw"
+email = "daw.dev04@gmail.com"
+

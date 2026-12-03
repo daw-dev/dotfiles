@@ -1,0 +1,19 @@
+# "$schema" = "https://yazi-rs.github.io/schemas/theme.json"
+
+[icon]
+append_dirs = [
+  { name = "unity", text = "" },
+  { name = "Unity", text = "" },
+  { name = "rust", text = ""},
+  { name = "projects", text = "" },
+  { name = "java", text = "" },
+  { name = "web", text = "󰖟"},
+  { name = "javascript", text = "" },
+  { name = "react", text = "" },
+  { name = "godot", text = "" },
+  { name = "uni", text = "" },
+]
+
+[flavor]
+dark  = "noctalia"
+light = "noctalia"

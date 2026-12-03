@@ -1,0 +1,5 @@
+[packages]
+aur = ["neofetch"]
+
+[links]
+"config" = "~/.config/neofetch"

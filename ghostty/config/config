@@ -1,0 +1,19 @@
+custom-shader = ./shaders/cursor_smear.glsl
+
+resize-overlay = never
+
+window-padding-x = 20
+window-padding-y = 20
+
+confirm-close-surface = false
+
+cursor-style = bar
+
+background-opacity = 0.8
+background-blur = 20
+background = #101515
+
+keybind = ctrl+enter=text:\x15nvieybind = ctrl+enter=text:\x15nvim .\n
+
+# font-family = "CaskaydiaCove Nerd Font"
+theme = noctalia

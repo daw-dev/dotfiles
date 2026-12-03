@@ -1,0 +1,11 @@
+# Shell history & runtime state
+nushell/config/history.txt
+**/history.txt
+
+# Backups created during relinking
+*.bak
+*.bak.*
+
+# OS / editor noise
+.DS_Store
+Thumbs.db

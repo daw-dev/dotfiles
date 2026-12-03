@@ -1,0 +1,16 @@
+depends_on = ["ghostty", "nushell", "yazi"]
+
+[packages]
+arch = [
+  "hyprland",
+  "xdg-desktop-portal-hyprland",
+  "hyprshot",
+  "hypridle",
+  "hyprlock",
+  "udiskie",
+  "btop",
+]
+aur = ["noctalia-shell"]
+
+[links]
+"config" = "~/.config/hypr"
